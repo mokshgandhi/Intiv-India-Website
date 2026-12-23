@@ -114,6 +114,9 @@ export function Navbar() {
 
         <div className="hidden items-center gap-2 xl:flex">
           <Button asChild variant="ghost" className="text-ink hover:bg-mist hover:text-ink">
+            <Link href="/careers">Careers</Link>
+          </Button>
+          <Button asChild variant="ghost" className="text-ink hover:bg-mist hover:text-ink">
             <Link href="/contact">Contact</Link>
           </Button>
           <Button asChild className="bg-ink text-white hover:bg-ink/90">
@@ -204,6 +207,11 @@ export function Navbar() {
               <Button asChild size="lg" variant="outline" className="border-ink/20 bg-white text-ink hover:bg-mist hover:text-ink">
                 <Link href="/contact" onClick={() => setIsMobileMenuOpen(false)}>
                   Contact
+                </Link>
+              </Button>
+              <Button asChild size="lg" variant="outline" className="border-ink/20 bg-white text-ink hover:bg-mist hover:text-ink">
+                <Link href="/careers" onClick={() => setIsMobileMenuOpen(false)}>
+                  Careers
                 </Link>
               </Button>
             </motion.div>

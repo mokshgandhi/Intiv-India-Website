@@ -13,6 +13,7 @@ const explore = [
 
 const workWithUs = [
   { name: "Partner with us", href: "/partner" },
+  { name: "Careers", href: "/careers" },
   { name: "Contact", href: "/contact" },
 ]
 
